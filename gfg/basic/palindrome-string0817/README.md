@@ -25,7 +25,7 @@ Explanation: "abc" does not read the same forwards and backwards, so it is not a
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T18:29:42.080Z  
+**Submitted:** 2026-12-03T18:31:18.466Z  
 
 ```py
 class Solution:
