@@ -44,15 +44,15 @@ Output: 2
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42.1 MB  
-**Submitted:** 2026-12-04T17:31:05.010Z  
+**Runtime:** 2 ms (beats 93.43%)  
+**Memory:** 63 MB (beats 19.24%)  
+**Submitted:** 2026-12-04T17:32:09.916Z  
 
 ```java
 class Solution {
     public int majorityElement(int[] nums) {
         int x=0, c=0;
-        for (int i=1; i<nums.length; i++)
+        for (int i=0; i<nums.length; i++)
         {
             if(c==0)
             x=nums[i];
