@@ -24,24 +24,26 @@ Explanation: There are 2 odd elements (1, 1) and no even elements.
 
 ## Solution
 
-**Language:** Python  
+**Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T16:50:30.622Z  
+**Submitted:** 2026-12-06T17:05:55.022Z  
 
-```py
-class Solution:
-	def countOddEven(self, arr):
-		#Code here
-		e=0
-		o=0
-		for i in arr:
-		    if i%2!=0:
-		        o=o+1
-            else:
-                e=e+1
-        return [o,e]        
-		        
+```java
+class Solution {
+    public int[] countOddEven(int[] arr) {
+        // Code here
+        int e=0,o=0;
+        for(int i=0; i<arr.length; i++)
+        {
+            if(arr[i]%2!=0)
+            o+=1;
+            else
+            e+=1;
+        }
+        return new int[]{o, e};
+    }
+}
 ```
 
 ---
