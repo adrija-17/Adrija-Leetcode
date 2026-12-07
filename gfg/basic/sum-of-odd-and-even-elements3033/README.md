@@ -24,28 +24,17 @@ Explanation: Odd numbers upto 6 are 1, 3, 5 and their sum = 1 + 3 + 5 = 9.Even n
 
 ## Solution
 
-**Language:** Java  
+**Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T17:49:36.171Z  
+**Submitted:** 2026-12-07T17:54:45.620Z  
 
-```java
-class Solution {
-    public int[] findSum(int n) {
-        int a[]= new int[2];
-        int e=0,o=0;
-        for(int i=0; i<=n; i++)
-        {
-            if(i%2!=0)
-            o+=i;
-            else
-            e+=i;
-        }
-        a[0]=o;
-        a[1]=e;
-        return a;
-    }
-}
+```py
+class Solution:
+    def findSum(self, n):
+        k = n // 2                  
+        m = (n + 1) // 2
+        return [m * m, k * (k + 1)]
 ```
 
 ---
