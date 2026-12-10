@@ -26,26 +26,21 @@ Consists of lowercase alphabets and spaces to separate words
 
 ## Solution
 
-**Language:** Java  
+**Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T18:03:06.088Z  
+**Submitted:** 2026-12-10T17:35:15.138Z  
 
-```java
-class Solution {
-    public String convert(String s) {
-        String res = "";
-        for (int i = 0; i < s.length(); i++) {
-            char c = s.charAt(i);
-            if (i == 0 || s.charAt(i - 1) == ' ') {
-                res = res + Character.toUpperCase(c);   
-            } else {
-                res = res + c;                          
-            }
-        }
-        return res;
-    }
-}
+```py
+class Solution:
+    def convert(self, s: str) -> str:
+        s1 = ""
+        for i in range(len(s)):
+            if i == 0 or s[i - 1] == ' ':
+                s1 = s1 + s[i].upper()    
+            else:
+                s1 = s1 + s[i]            
+        return s1
 ```
 
 ---
