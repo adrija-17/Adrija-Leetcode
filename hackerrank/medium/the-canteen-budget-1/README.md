@@ -59,7 +59,7 @@ Since 100 is less than or equal to the available budget of 120 rupees, the outpu
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T09:51:21.295Z  
+**Submitted:** 2026-12-10T09:53:53.332Z  
 
 ```java
 import java.util.*;
@@ -68,6 +68,7 @@ public class Canteen
     public static void main(String args[])
     {
         Scanner sc=new Scanner (System.in);
+        int t= sc.nextInt();
         int n= sc.nextInt();
         int p = sc.nextInt();
         int b = sc.nextInt();
