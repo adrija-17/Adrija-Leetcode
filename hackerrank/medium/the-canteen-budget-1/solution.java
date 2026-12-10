@@ -5,12 +5,15 @@ public class Canteen
     {
         Scanner sc=new Scanner (System.in);
         int t= sc.nextInt();
+        while(t-->0)
+        {
         int n= sc.nextInt();
         int p = sc.nextInt();
         int b = sc.nextInt();
         if(n*p<=b)
-        System.out.print("YES");
+        System.out.println("YES");
         else
-        System.out.print("NO");
-    }
+        System.out.println("NO");
+        }
+}
 }
