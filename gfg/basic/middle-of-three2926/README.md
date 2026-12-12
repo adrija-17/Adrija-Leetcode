@@ -32,18 +32,21 @@ a, b, c are distinct.
 
 ## Solution
 
-**Language:** Python  
+**Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T17:58:45.478Z  
+**Submitted:** 2026-12-12T18:12:44.888Z  
 
-```py
-class Solution:
-    def middle(self, a, b, c):
-        #code here
-       maxi= max(a,max(b,c))
-       mini = min(b,min(a,c))
-       return  a + b + c - maxi - mini
+```java
+class Solution {
+    int middle(int a, int b, int c) {
+        if ((a > b) == (a < c)) 
+        return a;   
+        if ((b > a) == (b < c)) 
+        return b;   
+        return c;                           
+    }
+}
 ```
 
 ---
