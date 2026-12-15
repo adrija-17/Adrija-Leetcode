@@ -4,12 +4,12 @@
 
 ## Problem
 
-You are given an integer array `nums` sorted in  **non-decreasing order**. Let `k` be the number of distinct elements in `nums`.
+You are given an integer array `nums` sorted in **non-decreasing order**. Let `k` be the number of distinct elements in `nums`.
 
 Your task is to:
 
-- Modify nums in-place so that its first k elements contain each distinct value exactly once, in sorted order.
-- Return k.
+- Modify `nums` **in-place** so that its first `k` elements contain each distinct value exactly once, in sorted order.
+- Return `k`.
 
 Only the first `k` elements of `nums` are checked. The remaining elements can have any value, and you do not need to change the length of the array.
 
@@ -30,7 +30,7 @@ for (int i = 0; i < k; i++) {
 
 ```
 
-If all assertions pass, then your solution will be  **accepted**.
+If all assertions pass, then your solution will be **accepted**.
 
  
 
@@ -60,16 +60,16 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 
  **Constraints:** 
 
-- 1 <= nums.length <= 3 * 104
-- -100 <= nums[i] <= 100
-- nums is sorted in non-decreasing order.
+- `1 <= nums.length <= 3 * 104`
+- `-100 <= nums[i] <= 100`
+- `nums` is sorted in **non-decreasing** order.
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 99.69%)  
-**Memory:** 46.2 MB (beats 58.47%)  
-**Submitted:** 2026-12-14T18:18:48.208Z  
+**Memory:** 46 MB (beats 74.67%)  
+**Submitted:** 2026-12-15T17:53:20.327Z  
 
 ```java
 class Solution {
